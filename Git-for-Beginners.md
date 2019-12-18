@@ -56,6 +56,14 @@ Below are some terms that you will run into quite often when developing with git
 
 Short for repository, this refers to the folder that is managed by git. Your *local repo* can be linked to a *repo* online for backups and collaboration, and can contain your Xcode project, a readme, your design files, and many other things.
 
+#### Maintainers
+
+The developers that are in charge of a project and its repository.
+
+#### Contributors
+
+The developers that have added and made changes to the code of a repository, even if they don't generally have access to that repository.
+
 #### Commit
 
 A set of changes, which can include new, renamed, or removed files, or specific lines of code, that all work together to represent a concrete change that you made within your project. *Commits* are saved in the order that they are made, and have a special identifier that they can be referred by, along with a commit message that describes that the commit aims to fix.
@@ -102,6 +110,10 @@ The action of bringing other code into your repo. This can refer to when you pul
 
 The action of sending your changes from your local repo up to a remote that you control.
 
+#### Pull Request
+
+A branch, along with a description and subsequent discussion, that is submitted to be reviewed and merged by the maintainers of the project.
+
 #### Stash
 
 The action of setting asside a set of changes that are being worked on, usually so you can perform another action in git, without committing them.
@@ -115,3 +127,8 @@ A rebase can also refer to a set of actions a developer can take to rename commi
 #### Cherry Pick
 
 The action of selecting specific commits, and re-committing them to a different branch that might have a different history or commits.
+
+#### Submodule
+
+Another repository that has been included as a part of a larger one, without duplicating code between the two of them.
+
