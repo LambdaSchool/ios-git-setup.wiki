@@ -5,6 +5,12 @@ As a beginner, you will be using git in one of three ways:
 * To access and submit changes on other people's projects.
 * To back up your own project on GitHub, allowing you to access and work on it from multiple computers.
 
+## Table of Contents
+
+* [Getting Started](#getting-started)
+  * [Project Location](#project-location)
+  * [Terminology](#terminology)
+
 ## Getting Started
 
 Before getting starting, it's recommended that you follow the steps in [this repository](https://github.com/LambdaSchool/ios-git-setup#installation-instructions) to ensure that your computer is prepared to use git effectively. You'll have access to two new tools in the process, TextMate and GitHub Desktop, which will allow you to learn and get comfortable with git in a visual way before diving into how the command line works.
@@ -42,3 +48,70 @@ From this point forward, you are free to organize your projects however you like
 $ cd ~/Development
 ```
 
+### Terminology
+
+Below are some terms that you will run into quite often when developing with git.
+
+#### Repo
+
+Short for repository, this refers to the folder that is managed by git. Your *local repo* can be linked to a *repo* online for backups and collaboration, and can contain your Xcode project, a readme, your design files, and many other things.
+
+#### Commit
+
+A set of changes, which can include new, renamed, or removed files, or specific lines of code, that all work together to represent a concrete change that you made within your project. *Commits* are saved in the order that they are made, and have a special identifier that they can be referred by, along with a commit message that describes that the commit aims to fix.
+
+#### History
+
+Also referred to as the *log*; the series of commits that have been made up until now, along with their commit messages or summaries.
+
+#### Branch
+
+A specific set of commits that typically represent a complete feature, or the work in progress fot one. A *branch* will typically diverge and branch out from (or be based on) another base *branch*, and then be merged or re-based when the feature it represents is complete.
+
+The verb *to branch* refers to the action of creating a new branch based off of the current one.
+
+#### Master
+
+`master` is the name given to the main branch that all other branches are based off of.
+
+#### Merge
+
+The action of bringing the changes from one branch into another, and resolving any inconsistencies in a single commit. Branches are typically merged into the master branch.
+
+#### Clone
+
+The action of making a local copy of an online repo.
+
+#### Remote
+
+The repository that is located on a server such as GitHub that tracks progress from multiple local repos. You can add multiple *remotes* to represent multiple servers or online repositories that you wish to sync with. The default remote for the online repo that the local repo was cloned from is called `origin`.
+
+#### Fork
+
+The action of copying an online repo that you don't control into your account, so you can make changes without impacting the progress of the main developers working on the original repository. When cloned locally, a forked repo might refer to the original repository with a remote called `upstream`.
+
+#### Checkout
+
+The action of switching between branches.
+
+#### Pull
+
+The action of bringing other code into your repo. This can refer to when you pull code from a remote repo to your local repo, or when someone requests that you pull code from their fork to the online repo that you control.
+
+#### Push
+
+The action of sending your changes from your local repo up to a remote that you control.
+
+#### Stash
+
+The action of setting asside a set of changes that are being worked on, usually so you can perform another action in git, without committing them.
+
+#### Rebase
+
+The action of taking the base of a set of commits (usually all contained within a single branch), and moving them all to a new base, usually to incorporate changes that others have made into your work-in-progress branch.
+
+A rebase can also refer to a set of actions a developer can take to rename commits, delete and squash multiple commits into a single commit, or otherwise edit the contents of a commit that was already made.
+
+#### Cherry Pick
+
+The action of selecting specific commits, and re-committing them to a different branch that might have a different history or commits.
