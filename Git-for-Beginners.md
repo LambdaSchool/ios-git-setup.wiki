@@ -10,6 +10,9 @@ As a beginner, you will be using git in one of three ways:
 * [Getting Started](#getting-started)
   * [Project Location](#project-location)
   * [Terminology](#terminology)
+* [Working Locally with Git](#working-locally-with-git)
+* [Forking Repositories](#forking-repositories)
+* [Working Remotely with Git](#working-remotely-with-git)
 
 ## Getting Started
 
@@ -132,3 +135,52 @@ The action of selecting specific commits, and re-committing them to a different 
 
 Another repository that has been included as a part of a larger one, without duplicating code between the two of them.
 
+
+## Working Locally with Git
+
+When you are creating a quick project, and don't necessarily want to upload it to a site like GitHub, but would still like to keep a history of your changes as you work, it can be useful to create a **local git repository**.
+
+The general flow is quite simple:
+1. Create a git repo with an existing project folder, or create the at the same time using Xcode.
+2. Create a branch for what you plan to work on.
+3. Commit your changes as you make them.
+4. (Optionally) Create a new branch as you switch to a new topic you are working on.
+
+
+TODO: Instructions using Xcode, GitHub Desktop, and Terminal for working locally with Git
+
+
+## Forking Repositories
+
+Typically, when you want to work on a repository that you are not a direct team member of, you will find yourself **forking** the repo, and **submitting a pull request** when you are done.
+
+The general flow is quite simple:
+1. Fork a repo you are interested in contributing to on GitHub.
+2. Clone your fork locally so you can have a copy of all the code to work with.
+3. Create a branch for what you plan to work on.
+4. Commit your changes as you make them.
+5. Push your changes back up to your fork online.
+6. Submit a pull request when you are ready to contribute your changes and have them be reviewed.
+
+
+TODO: Instructions using Xcode, GitHub Desktop, and Terminal for working with Forks
+
+
+## Working Remotely with Git
+
+When your project with a local repo grows, and you wish to keep a better backup of it, or wish to work on it from multiple computers, you can **push it to a remote repository** you control.
+
+To get it set up:
+1. Create a remote repo.
+2. Push your changes back up to your online remote.
+3. Clone the repo on your other machines.
+
+Then the general flow will be familiar:
+1. Create a branch for what you plan to work on.
+2. Commit your changes as you make them.
+3. Push your changes back up to your online remote.
+4. Pull your changes on your other computer.
+5. Continue committing changes.
+
+
+TODO: Instructions using Xcode, GitHub Desktop, and Terminal for working with your own remotes
