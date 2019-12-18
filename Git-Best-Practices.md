@@ -18,6 +18,12 @@ If two people absolutely need to work on a shared feature that might not be read
 
 To drive this in as much as possible, I recommend that each branch be named with the developer's initials or name, followed by the feature that it aims to work towards, all lowercase, and separated by dashes: `db-bug-fixes`, or `dimitri-new-detail-vc` (Note that there are plenty of other good conventions for branch naming, as long as you are consistent).
 
+## No Branch Re-Use
+
+Once a branch has been submitted as a pull request, it should never be re-used. Specifically, after a PR has been merged, a branch should be deleted both on GitHub, and on anyone's local machines, and a new branch from `master` should be made.
+
+Although the *branch name* can be reused **if** you are careful to delete it from everywhere before reusing it, it is not recommended.
+
 ## Great Commit Messages
 
 In order to use git to it's full capacity, it is important to write informative commit messages. The general rules I suggest are the following:
