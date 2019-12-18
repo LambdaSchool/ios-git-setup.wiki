@@ -68,3 +68,8 @@ You should also tag the last commit before a new version with the last version n
 * _Change F_
 * _Change G_ (sent to App Store, and tagged `1.0-3`)
 * `Version 1.0.1 (4)`
+
+## Git is Not Compatible with iCloud
+
+Git repositories will generally not be compatible with sync services like iCloud or Dropbox, and it is highly discouraged to save your projects in folders controlled by these sync services, such as your Desktop or your Documents folder. To work around this, you can create a special Development folder by following the instructions in the [Git for Beginners](Git-for-Beginners#project-location) guide.
+
