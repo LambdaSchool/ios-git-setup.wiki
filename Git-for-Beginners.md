@@ -18,7 +18,7 @@ I highly suggest that before you start using git, you should set up a `Developme
 To do this, follow the steps below:
 1. Navigate to the **Finder** by clicking the icon below in the Dock:
 
-[[/images/Git-for-Beginners/project-location-finder-icon.png|Finder Icon]]
+[[/images/Git-for-Beginners/project-location-finder-icon.png|Finder Icon in the Dock]]
 
 2. From the **Go** menu, choose **Home**:
 
@@ -26,7 +26,19 @@ To do this, follow the steps below:
 
 3. Create a new folder in the window that opens by going to the **File** menu, and choosing **New Folder**:
 
+[[/images/Git-for-Beginners/file-new-folder-menu.png|File ➙ New Folder]]
+
 4. Name the folder `Development`, and press the return key to confirm your choice:
 
+[[/images/Git-for-Beginners/rename-folder.png|Rename the new Folder to "Development"]]
+
 5. To make it easy to access your new Development folder, drag it to the sidebar:
+
+[[/images/Git-for-Beginners/drag-to-sidebar.png|Drag the Development folder to your Sidebar]]
+
+From this point forward, you are free to organize your projects however you like! As a bonus, from the command line, this folder can easily be accessed from anywhere by typing:
+
+```
+$ cd ~/Development
+```
 
