@@ -16,6 +16,8 @@ Another occasion for two people to develop on the same branch may occur if the r
 
 If two people absolutely need to work on a shared feature that might not be ready for prime time, then they should create a shared feature branch, and they should each create their own branches off of it, and submit pull requests regularly to it. One member will periodically need to re-base the feature branch off of the latest commit from master, but they should get everyone's approval before doing so, since it would likely mess everyone's local branches up if they weren't finished with their work (remember, **Communication is Key!**)
 
+To drive this in as much as possible, I recommend that each branch be named with the developer's initials or name, followed by the feature that it aims to work towards, all lowercase, and separated by dashes: `db-bug-fixes`, or `dimitri-new-detail-vc` (Note that there are plenty of other good conventions for branch naming, as long as you are consistent).
+
 ## Great Commit Messages
 
 In order to use git to it's full capacity, it is important to write informative commit messages. The general rules I suggest are the following:
