@@ -33,4 +33,10 @@ Using the Terminal allows you full access to git's features, at the cost of incr
 
 ### TextMate — [Download](https://macromates.com)
 
-As a basic text editor, TextMate is great when all you need is to quickly edit a file without opening Xcode. Additionally, it can be [configured](https://github.com/LambdaSchool/ios-git-setup#1-download-textmate) to be used when the more complex features of git requires it.  
+As a basic text editor, TextMate is great when all you need is to quickly edit a file without opening Xcode. Additionally, it can be [configured](https://github.com/LambdaSchool/ios-git-setup#1-download-textmate) to be used when the more complex features of git requires it.
+
+## Contributors
+
+If you are contributing to these guides, I encourage you to add your name below. Most recommendations have been made from my (Dimitri's) own experience and point of views, so if you encounter the first person in these guides, you'll now know who they are from. If in doubt, however, this wiki itself can be [cloned](https://github.com/LambdaSchool/ios-git-setup.wiki.git) locally, and any typical git authors tool should be able to show you who contributed to a particular line.
+
+* Dimitri Bouniol ([@dimitri](https://app.slack.com/team/UMTJ3RM7U) on Slack)
